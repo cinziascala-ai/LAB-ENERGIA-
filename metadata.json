@@ -1,0 +1,6 @@
+{
+  "name": "Laboratorio Energia: Dalla Centrale a Casa",
+  "description": "Lezione interattiva di Tecnologia per la scuola secondaria di primo grado sul funzionamento della centrale termoelettrica, trasporto dell'energia, corrente continua e alternata, sicurezza, ambiente e sostenibilità.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
