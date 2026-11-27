@@ -199,7 +199,7 @@ export const ViewModeShareBar: React.FC<ViewModeShareBarProps> = ({
                   type="url"
                   value={customUrl}
                   onChange={(e) => handleCustomUrlChange(e.target.value)}
-                  placeholder="Incolla qui l'URL pubblico dove hai pubblicato questa app"
+                  placeholder="Es. https://cinziascala-ai.github.io/LAB-ENERGIA-/"
                   aria-label="Inserisci URL pubblico dove è pubblicata questa app"
                   className="flex-1 min-w-0 px-3 py-1.5 text-xs font-mono text-slate-800 bg-slate-50 border border-slate-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-600"
                 />
